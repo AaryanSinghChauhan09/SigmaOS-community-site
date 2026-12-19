@@ -1,6 +1,6 @@
 ---
 name: sigmaos-community-site-maintenance
-description: Maintain SigmaOS-community-site (sigmaos): Maintain SigmaOS-community-site implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-community-site (sigmaos): Maintain SigmaOS-community-site implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-community-site Maintenance & Parity Skill
