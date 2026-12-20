@@ -1,6 +1,6 @@
 # SigmaOS-community-site
 
-SigmaOS -community-site component.
+> Community artwork for SigmaOS.
 
 ## Overview
 
