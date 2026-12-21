@@ -1,6 +1,6 @@
 # SigmaOS-community-site Component Wiki
 
-SigmaOS SigmaOS-community-site component
+> Community artwork for SigmaOS
 
 ## Overview
 
