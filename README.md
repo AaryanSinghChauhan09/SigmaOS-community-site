@@ -3,7 +3,7 @@
 - **Description:** > Community artwork for SigmaOS
 - **Kind:** component
 - **Language:** Rust · **Maturity:** unknown
-- **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC
+- **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC + shell tool(s): `sigmaos-king.jpeg`, `sigmaos-queen.jpeg`
 - **Tests:** none detected
 
 ## Build & Test
