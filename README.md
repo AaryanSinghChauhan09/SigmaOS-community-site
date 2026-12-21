@@ -6,6 +6,23 @@
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC + shell tool(s): `sigmaos-king.jpeg`, `sigmaos-queen.jpeg`
 - **Tests:** none detected
 
+## Quick start
+
+```sh
+cargo build --release
+cargo run --release --
+# or install: cargo install --path .
+```
+
+```sh
+./sigmaos-king.jpeg --help
+```
+
+## What's next
+
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## Build & Test
 
 ```sh
