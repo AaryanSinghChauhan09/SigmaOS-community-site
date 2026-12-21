@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-community-site
 - **Description:** > Community artwork for SigmaOS
-- **Implementation:** Rust crate — 1 source file(s), ~50 LOC + shell tool(s): `sigmaos-queen.jpeg`, `sigmaos-king.jpeg`
+- **Implementation:** Rust — 1 source file(s), ~50 LOC + 1 shell script(s), ~79 LOC + shell tool(s): `sigmaos-queen.jpeg`, `sigmaos-king.jpeg`
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: sync generated status/readme from fleet state (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
