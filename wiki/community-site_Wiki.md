@@ -6,7 +6,7 @@ Community artwork assets for SigmaOS
 
 SigmaOS-community-site is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-community-site`
 
 **Depends on:** (none)
 
