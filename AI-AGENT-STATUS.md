@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-community-site
-- **Description:** > Community artwork for SigmaOS
+- **Description:** Community artwork assets for SigmaOS
 - **Implementation:** Rust — 1 source file(s), ~50 LOC + 1 shell script(s), ~79 LOC + shell tool(s): `sigmaos-queen.jpeg`, `sigmaos-king.jpeg`
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1

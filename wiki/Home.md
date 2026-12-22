@@ -1,10 +1,10 @@
 # SigmaOS-community-site
 
-> Community artwork for SigmaOS.
+Community artwork assets for SigmaOS.
 
 ## Overview
 
-`SigmaOS-community-site` — > Community artwork for SigmaOS. It follows the fleet-wide
+`SigmaOS-community-site` — Community artwork assets for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

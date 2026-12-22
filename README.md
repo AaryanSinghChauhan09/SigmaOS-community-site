@@ -1,6 +1,6 @@
 # SigmaOS-community-site
 
-- **Description:** > Community artwork for SigmaOS
+- **Description:** Community artwork assets for SigmaOS
 - **Kind:** component
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC + shell tool(s): `sigmaos-king.jpeg`, `sigmaos-queen.jpeg`
