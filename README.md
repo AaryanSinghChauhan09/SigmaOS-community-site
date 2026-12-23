@@ -5,6 +5,7 @@
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC + shell tool(s): `sigmaos-king.jpeg`, `sigmaos-queen.jpeg`
 - **Tests:** none detected
+- **Provides:** `sigmaos-community-site`
 
 ## Quick start
 
