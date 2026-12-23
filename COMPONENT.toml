@@ -1,5 +1,5 @@
 [component]
-name = "sigmaos-community-site"
+name = "SigmaOS-community-site"
 description = "Community artwork assets for SigmaOS"
 id = "sigmaos-community-site"
 kind = "component"
