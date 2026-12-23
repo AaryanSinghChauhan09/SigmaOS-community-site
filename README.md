@@ -10,9 +10,7 @@
 ## Quick start
 
 ```sh
-cargo build --release
-cargo run --release --
-# or install: cargo install --path .
+bash -n bin/* && bin/$(ls bin | head -1) --help
 ```
 
 ```sh
@@ -27,10 +25,7 @@ cargo run --release --
 ## Build & Test
 
 ```sh
-cargo build
-cargo test
-cargo clippy -- -D warnings
-cargo fmt --check
+bash -n bin/*
 ```
 
 ## Agent notes
